@@ -785,6 +785,22 @@ body {
     margin-left: 12px;
 }
 
+.contact-form button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.contact-form .form-status {
+    min-height: 1.4em;
+    margin: 12px 0 0;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.85rem;
+}
+
+.contact-form .form-status[data-state="error"] {
+    color: #ffb3b3;
+}
+
 .location-section {
     position: relative;
     min-height: 520px;
