@@ -961,8 +961,7 @@ body {
         overflow-y: auto;
         overscroll-behavior: contain;
         padding: 1px;
-        color: var(--white);
-        padding-bottom: 250px;
+        padding-bottom: 100%;
         border: 1px solid rgba(255, 255, 255, 0.10);
         border-radius: 12px;
         background: linear-gradient(135deg,var(--pink), var(--purple));
@@ -976,6 +975,8 @@ body {
     .primary-nav a {
         padding: 8px 12px;
         text-align: right;
+        font-size: 1.5rem;
+        color: var(--white);
     }
 
     .primary-nav a::after {
