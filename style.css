@@ -964,7 +964,7 @@ body {
         padding-bottom: 100%;
         border: 1px solid rgba(255, 255, 255, 0.10);
         border-radius: 12px;
-        background: linear-gradient(135deg,var(--pink), var(--purple));
+        background: linear-gradient(135deg,rgba(231, 71, 98, 0.849), rgba(197, 16, 197, 0.8));
         flex-direction: column;
         align-items: stretch;
         margin-right: -15px;
@@ -1067,18 +1067,12 @@ body {
         height: 78px;
     }
 
-    .logo,
-    .footer-logo {
-        width: 120px;
-        height: 46px;
+    .logo{
+        width: 140px;
+        height: 60px;
         object-fit: contain;
     }
-
-    .footer-logo {
-        width: 108px;
-        height: 41px;
-    }
-
+    
     .primary-nav {
         top: 78px;
         right: 16px;
